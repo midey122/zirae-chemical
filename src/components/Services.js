@@ -5,10 +5,10 @@ export default function Services() {
   return (
     <section className="services" id="services">
       <div className="services-container">
-        <h2 className="services-title">Our Services</h2>
+        <h2 className="services-title">Professional Painting & <h2>Design Solutions</h2></h2>
         <p className="services-subtitle">
-          We offer a wide range of digital solutions to help you stand out in
-          the online world.
+         From stunning interior tranformations to durable exterior caotings, we deliver excellence across
+         every project with unmatched attention to details
         </p>
 
         <div className="services-grid">
@@ -16,10 +16,10 @@ export default function Services() {
           <div className="service-card">
             <div className="service-img-wrapper">
               <img src="/assets/images/paint 1" alt="Web Development" />
-              <span className="badge">Premium</span>
+              <span className="badge">✨Premium</span>
             </div>
             <div className="service-content">
-              <h3>Painting</h3>
+              <h3>Interior & Exterior Painting</h3>
               <p>
                 Responsive and modern websites built with the latest
                 technologies.
@@ -36,7 +36,7 @@ export default function Services() {
           <div className="service-card">
             <div className="service-img-wrapper">
               <img src="/assets/images/pop1.webp" alt="E-Commerce" />
-              <span className="badge">Premium</span>
+              <span className="badge">✨Premium</span>
             </div>
             <div className="service-content">
               <h3>POP & Ceiling Design</h3>
@@ -55,7 +55,7 @@ export default function Services() {
           <div className="service-card">
             <div className="service-img-wrapper">
               <img src="/assets/images/cotton2.webp"  alt="Mobile Apps" />
-              <span className="badge">Premium</span>
+              <span className="badge">✨Premium</span>
             </div>
             <div className="service-content">
               <h3>House Aesthetic</h3>
@@ -75,10 +75,10 @@ export default function Services() {
           <div className="service-card">
             <div className="service-img-wrapper">
               <img src="/assets/images/web image3.webp"  alt="UI/UX Design" />
-              <span className="badge">Premium</span>
+              <span className="badge">✨Premium</span>
             </div>
             <div className="service-content">
-              <h3>UI / UX Design</h3>
+              <h3>Wall Screeding & finishing</h3>
               <p>
                 Beautiful and user-friendly designs that make your brand
                 unforgettable.
