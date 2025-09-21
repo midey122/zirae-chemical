@@ -74,7 +74,7 @@ export default function Services() {
           {/* UI/UX Design */}
           <div className="service-card">
             <div className="service-img-wrapper">
-              <img src="/assets/images/web image3.webp"  alt="UI/UX Design" />
+              <img src="/assets/images/wall.jpg"  alt="UI/UX Design" />
               <span className="badge">✨Premium</span>
             </div>
             <div className="service-content">

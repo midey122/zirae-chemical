@@ -345,7 +345,7 @@ align-items:center;
 .hero-caption {
   margin-top: 1rem;
   font-size: 1.08rem;
-  color: #009a9f;
+  color: #0734bb;
   font-weight: 700;
   background: #fff;
   padding: 0.5rem 1.2rem;
@@ -1093,7 +1093,7 @@ padding: 0%};
 }
 
 #testimonials .service-item strong {
-    color: #009f8e;
+    color: #0A2472;
     font-size: 1rem;
     font-weight: 700;
     display: block;
