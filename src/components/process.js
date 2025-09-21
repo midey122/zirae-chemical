@@ -35,8 +35,7 @@ const App = () => {
           background-color: #f9fafb;
           padding-top: 4rem;
           padding-bottom: 4rem;
-          padding-left: 1rem;
-          padding-right: 1rem;
+          margin-inline:5%;
           font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
         }
 

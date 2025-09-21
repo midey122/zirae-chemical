@@ -1,4 +1,6 @@
 import React, { useEffect, useState } from 'react';
+import { ArrowRight } from 'lucide-react';
+
 
 const houseImages = [
   {
@@ -38,14 +40,19 @@ const Hero = () => {
     <section className="hero-split">
       <div className="hero-left">
         <h1>
-          <span className="highlight">Transform Your Home</span>
+          Transform Your  Space  <br></br>
+          <span className="highlight">With Expert Design</span>
         </h1>
         <p>
           We specialize in <strong>house rebuilding</strong>, <strong>painting</strong>, and <strong>aesthetic upgrades</strong>.<br />
           Let Zirae Chemicals bring your dream home to life with modern design, quality materials, and expert craftsmanship.
         </p>
-        <a href="#contact" className="cta-btn">Book Us Today</a>
+       <div className='two'>
+         <a href="#contact" className="cta-btn">Start Your Project </a>
+         <a href="#contact" className="cta-btn2">View Our Work</a>
+       </div>
       </div>
+
       <div className="hero-right">
         <div className={`hero-slider${fade ? ' fade-in' : ' fade-out'}`}>
           <img
