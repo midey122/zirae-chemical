@@ -26,8 +26,8 @@ const Projects = () => {
       keyResult: "15 rooms redesigned",
       testimonial: "The POP ceiling designs are absolutely stunning. Exceeded all expectations!",
       client: "Empire Homes Nigeria",
-      before: "/assets/images/cotton.webp",
-      after: "/assets/images/cotton.webp",
+      before: "/assets/images/B1.JPG",
+      after: "/assets/images/b2.JPG",
     },
     {
       category: "Corporate Office",

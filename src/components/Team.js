@@ -4,7 +4,7 @@ import React from "react";
 const Team = () => {
   return (
     <section id="team" className="team-section">
-      <h2 className="team-title">Meet Our Team</h2>
+      {/* <h2 className="team-title">Meet Our Team</h2> */}
       <p className="team-intro">
         At Zirae Chemicals, our team blends expertise with creativity to bring
         transformative solutions to the chemical industry. Each member combines

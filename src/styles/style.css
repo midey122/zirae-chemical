@@ -242,14 +242,14 @@ border-radius: 40px;
   /* -webkit-background-clip: text; */
   /* -webkit-text-fill-color: transparent; */
   font-weight: 900;
-  color: #0A2472;
+  color: #3a86ff;
   font-style: italic;
 
 }
 
 .hero-left p {
   font-size: 1.25rem;
-  color: #333333 ;
+  color:  #4d4c4c ;
   margin-bottom: 2rem;
   line-height: 1.6;
 }
@@ -475,7 +475,7 @@ align-items:center;
   font-size: 1.05rem;
   line-height: 1.7;
   margin-bottom: 1.2rem;
-  color: #444;
+  color:  #666;
   max-width: 600px;
 }
 
@@ -902,7 +902,7 @@ padding: 0%};
   padding-left: 2.2rem;
   font-size: 1rem;
   line-height: 1.6;
-  color: #444;
+  color: #666;
   text-align: left;
 
 }
@@ -951,11 +951,13 @@ padding: 0%};
 }
 /* Mature & Responsive Team Section */
 .team-section {
-  /* padding: 60px 20px; */
-  margin-inline: 5%;
+  padding: 60px 5%;
+  /* margin-inline: 5%; */
   margin-bottom: 30px;
   text-align: left;
   padding-block: 30px;
+  background-color: white;
+  
 }
 
 .team-title {
@@ -968,7 +970,7 @@ padding: 0%};
   max-width: 700px;
   margin: 0 auto 40px;
   font-size: 1.1rem;
-  color: #555;
+  color: #666;
   text-align: center;
 }
 
@@ -1012,7 +1014,7 @@ padding: 0%};
 .team-bio {
   margin-top: 15px;
   font-size: 1rem;
-  color: #444;
+  color: #666;
   line-height: 1.5;
 }
 
@@ -1030,11 +1032,11 @@ padding: 0%};
 
 /* Mature & Responsive Testimonials Section */
 #testimonials {
-    /* padding: 3rem 2.5rem; */
+    padding: 3rem 2.5rem;
     max-width: 100%;
     /* margin-inline: 80px; */
     /* margin: 0 auto 2.5rem auto; */
-    margin-bottom: 60px;
+    /* margin-bottom: 60px; */
     background: #fff;
     border-radius: 18px;
     box-shadow: 0 2px 12px rgba(0,191,174,0.07);
@@ -1085,7 +1087,7 @@ padding: 0%};
 
 #testimonials .service-item p {
     font-size: 1.08rem;
-    color: #444;
+    color: #666;
     line-height: 1.7;
     margin-bottom: 1.2rem;
     font-style: italic;
@@ -1400,13 +1402,13 @@ footer div {
   justify-content: space-between;
   padding: 60px 8%;
   gap: 40px;
-  background: #f9fafb;
+  background: white;
   flex-wrap: wrap;
 }
 
 /* Left content */
 .expert-content {
-  flex: 1 1 450px;
+  flex: 1 1 250px;
 }
 
 .expert-content h2 {
