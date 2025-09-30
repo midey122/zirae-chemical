@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ArrowRight } from 'lucide-react';
-
+import { ArrowRight, Eye } from 'lucide-react';  // 👈 added Eye
 
 const houseImages = [
   {
@@ -40,18 +39,19 @@ const Hero = () => {
     <section className="hero-split">
       <div className="hero-left">
         <h1>
-          {/* TRANSFORM YOUR SPACE  <br></br>
-         WITH EXPERT DESIGN */}
-         WELCOME TO <br></br> ZIRAE CHEMICALS
+          WELCOME TO <br /> ZIRAE CHEMICALS
         </h1>
         <p>
           We specialize in <strong>house rebuilding</strong>, <strong>painting</strong>, and <strong>aesthetic upgrades</strong>.<br />
           Let Zirae Chemicals bring your dream home to life with modern design, quality materials, and expert craftsmanship.
         </p>
-       <div className='two'>
-         <a href="#contact" className="cta-btn">Start Your Project </a>
-         <a href="#contact" className="cta-btn2">View Our Work</a>
-       </div>
+        <div className="two">
+          <a href="#contact" className="cta-btn">Start Your Project</a>
+          <a href="#contact" className="cta-btn2">
+            <Eye className="inline-block mr-2 w-5 h-5" /> {/* 👈 Eye icon */}
+            View Our Work
+          </a>
+        </div>
       </div>
 
       <div className="hero-right">
