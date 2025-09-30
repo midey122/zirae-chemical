@@ -296,6 +296,10 @@ align-items:center;
   cursor: pointer;
   align-self: flex-start;
   text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
 }
 
 .hero-right {
