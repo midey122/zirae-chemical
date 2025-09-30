@@ -53,7 +53,7 @@ const Projects = () => {
 
   return (
     <section id="projects" ref={sectionRef} className="projects-animate">
-      <h2 className="projects-title">Our Projects</h2>
+      <h2 className="projects-title">OUR PROJECTS</h2>
 
       {projectData.map((proj, index) => (
         <div className="project-block" key={index}>

@@ -40,8 +40,9 @@ const Hero = () => {
     <section className="hero-split">
       <div className="hero-left">
         <h1>
-          Transform Your  Space  <br></br>
-          <span className="highlight">With Expert Design</span>
+          {/* TRANSFORM YOUR SPACE  <br></br>
+         WITH EXPERT DESIGN */}
+         WELCOME TO <br></br> ZIRAE CHEMICALS
         </h1>
         <p>
           We specialize in <strong>house rebuilding</strong>, <strong>painting</strong>, and <strong>aesthetic upgrades</strong>.<br />

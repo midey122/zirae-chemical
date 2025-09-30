@@ -5,7 +5,7 @@ export default function Services() {
   return (
     <section className="services" id="services">
       <div className="services-container">
-        <h2 className="services-title">Professional Painting & <h2>Design Solutions</h2></h2>
+        <h2 className="services-title">PROFESSIONAL PAINTING & <h2>DESIGN SOLUTIONS</h2></h2>
         <p className="services-subtitle">
          From stunning interior tranformations to durable exterior caotings, we deliver excellence across
          every project with unmatched attention to details

@@ -15,7 +15,7 @@ const WhyZirae = () => {
 
         {/* Right Content */}
         <div className="whyzirae-content">
-          <h2>Why Zirae Chemicals</h2>
+          <h2>WHY ZIRAE CHEMICALS</h2>
           <p className="intro">
             Paints aren’t just colors & POP aren’t just designs – They are
             the language of your space, the first impression people feel when

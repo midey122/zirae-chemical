@@ -68,7 +68,8 @@ const App = () => {
           font-size: 1.875rem;
           line-height: 2.25rem;
           font-weight: 700;
-          color: #111827;
+        color:#0A2472;
+
           margin-bottom: 1rem;
         }
 
@@ -232,7 +233,7 @@ const App = () => {
           {/* Section Title and Subtitle */}
           <div className="header-section">
             <h2 className="section-title">
-              Our Proven Process
+              OUR PROVEN PROCESS
             </h2>
             <p className="section-subtitle">
               Four strategic phases designed for excellence, efficiency, and exceptional results in every painting and design project.

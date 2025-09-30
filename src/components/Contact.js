@@ -25,7 +25,7 @@ const Contact = () => {
 
     return (
         <section id="contact" ref={sectionRef} className="contact-animate">
-            <h2>Contact Me</h2>
+            <h2>CONTACT ME</h2>
             <form className="contact-form" onSubmit={handleSubmit} autoComplete="off">
                 <div className="form-group">
                     <input type="text" name="name" placeholder="Your Name" required />

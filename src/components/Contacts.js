@@ -155,7 +155,7 @@ const App = () => {
       </style>
       <div className="serviceSectionContainer">
         <div className="serviceContentBlock">
-          <h2 className="sectionHeaderTitle">Our Service</h2>
+          <h2 className="sectionHeaderTitle">OUR SERVICE</h2>
           <p className="serviceDescriptionText">
             Based in Ogun State with comprehensive coverage across Lagos and Ogun. Our local presence ensures quick response times and deep understanding of regional preferences.
           </p>

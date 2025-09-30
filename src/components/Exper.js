@@ -6,7 +6,7 @@ const Exper = () => {
     <section className="expert-team">
       <div className="expert-content">
         <h2>
-          Meet Our <span className="highlight">Expert Team</span>
+          MEET OUR EXPERT TEAM
         </h2>
         <p>
           Our skilled team combines years of painting expertise with modern
